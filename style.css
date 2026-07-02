@@ -1,0 +1,106 @@
+  body{
+  background: black;
+}
+ul {
+  display: flex;
+  gap: 25px;
+}
+ul li a{
+  color: white;
+  text-decoration: none;
+}
+ul li a:hover{
+  color: white;
+  text-decoration: underline 2px;
+}
+.h1{
+  color: darkkhaki;
+  scale: 3;
+  text-decoration: none;
+  margin-left: 30%;
+}
+section{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.try a{
+  display: inline-block;
+  color: white; 
+  margin-left: 50px;
+  padding-top: 30px;
+  text-decoration: none;
+  color: white;
+}
+.try a:hover{
+  color: darkgrey;
+  cursor: pointer;
+}
+
+ header.second{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width:60%;
+  white-space: nowrap;
+} 
+
+ .main{
+  height:500px;
+  width: 800px;
+  margin-top: 20px;
+  margin-left: 40px;
+  border-radius: 30px;
+}
+.about {
+  color: darkgreen;
+  white-space: nowrap;
+  font-size: 40px;
+  margin-left: 50px;
+  margin-bottom: 100px;
+  font-family: 'Times New Roman', Times, serif; 
+}
+.offer{
+  color: darkkhaki;
+  font-size: 40px;
+  font-family:'Times New Roman', Times, serif;
+  display:block;
+  margin-top: 40px;
+  margin-left: 100px;
+  text-shadow: 2px 2px 4px;
+}
+button{
+  margin-left: 140px;
+  padding: 4px 8px;
+  background:lightblue;
+}
+ 
+.only{
+  font-size: 28px;
+  color: burlywood;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 30px 30px;
+  text-decoration: none;
+}
+ .img-1{
+  border: 2px solid lightsalmon ;
+  width: 150px;
+  height:200px;
+  margin-top: 50px;
+  border-radius: 20px;
+ }
+ .women{
+  text-align: center;
+  color: aliceblue;
+  margin-left: 10px;
+  display: inline;
+  background-color: blueviolet;
+  padding: 8px;
+  padding-left: 30px;
+  padding-right: 40px;
+ }
+ .img-2{  
+  height: 200px;
+  width: 150px;
+  }
