@@ -70,10 +70,10 @@ section{
   margin-left: 100px;
   text-shadow: 2px 2px 4px;
 }
-button{
-  margin-left: 140px;
-  padding: 4px 8px;
-  background:lightblue;
+ .shop{
+  background-color: lightgray;
+  padding: 5px;
+  margin-left: 130px;
 }
  
 .only{
@@ -83,24 +83,27 @@ button{
   margin: 30px 30px;
   text-decoration: none;
 }
- .img-1{
+nav{
+  display: flex;
+  gap: 40px;
+  padding: 20px 0;
+}
+ .img-1, .img-2, .img-3{
   border: 2px solid lightsalmon ;
   width: 150px;
   height:200px;
   margin-top: 50px;
   border-radius: 20px;
  }
- .women{
+ .women, .men, .sports{
   text-align: center;
   color: aliceblue;
   margin-left: 10px;
-  display: inline;
+  display:block;
   background-color: blueviolet;
   padding: 8px;
   padding-left: 30px;
-  padding-right: 40px;
+  padding-right: 35px;
  }
- .img-2{  
-  height: 200px;
-  width: 150px;
-  }
+ 
+  
