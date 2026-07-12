@@ -36,7 +36,6 @@ section{
   color: darkgrey;
   cursor: pointer;
 }
-
  header.second{
   display: flex;
   flex-direction: row;
@@ -45,7 +44,6 @@ section{
   width:60%;
   white-space: nowrap;
 } 
-
  .main{
   height:500px;
   width: 800px;
@@ -75,7 +73,6 @@ section{
   padding: 5px;
   margin-left: 130px;
 }
- 
 .only{
   font-size: 28px;
   color: burlywood;
@@ -85,17 +82,19 @@ section{
 }
 nav{
   display: flex;
-  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
   padding: 20px 0;
 }
- .img-1, .img-2, .img-3{
-  border: 2px solid lightsalmon ;
+ .img-1, .img-2, .img-3, .img-4, .img-5{
+  border: 2px solid lightsalmon;
   width: 150px;
   height:200px;
   margin-top: 50px;
   border-radius: 20px;
  }
- .women, .men, .sports{
+ .women, .men, .sports, .makeup, .perfumes{
   text-align: center;
   color: aliceblue;
   margin-left: 10px;
@@ -105,5 +104,4 @@ nav{
   padding-left: 30px;
   padding-right: 35px;
  }
- 
   

@@ -11,6 +11,7 @@
       <li><a href="">Home</a></li>
       <li><a href="">About</a></li>
       <li><a href="">Contact</a></li>
+      <li><a href="#" id="open-signin">Sign in</a></li>
     </ul>
   </section>
   <aside class="try">
@@ -47,6 +48,39 @@
         <img src="  https://images.pexels.com/photos/8032896/pexels-photo-8032896.jpeg" class="img-3">
         <button class="sports">Sports Wear</button>
        </div>
+       <div>
+        <img src="https://images.pexels.com/photos/34689878/pexels-photo-34689878.jpeg"  class="img-4">
+        <button class="makeup">Makeup & beauty</button>
+       </div>
+       <div>
+        <img src="https://images.pexels.com/photos/15096784/pexels-photo-15096784.jpeg"  class="img-5">
+        <button class="perfumes">Perfumes</button>
+       </div>
       </nav>
+<!-- --------signin------> 
+      <dialog id="signin-box">
+  <button id="close-signin" style="float:right">X</button>
+  <h2>Sign In</h2>
+  <form>
+    <input type="text" placeholder=" Name">
+    <input type="email" placeholder=" Email">
+    <input type="password" placeholder="password">
+    <button type="submit">Submit</button>
+  </form>
+</dialog>
+<script>
+  const signinlink = document.getElementById('open-signin');
+  const signinbox = document.getElementById('signin-box');
+  const closesignin = document.getElementById('close-signin')
+//open popup box
+signinlink.addEventListener('click', (e)=>{
+  e.preventDefault();
+  signinbox.showModal();
+})
+//close popup box
+closesignin.addEventListener('click',()=>{
+  signinbox.close();
+})
+</script>
 </body>
 </html> 
