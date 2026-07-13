@@ -1,0 +1,28 @@
+body{
+    background: lightyellow;
+  }
+  .title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:darkslategray;
+    text-shadow: 2px 2px 3px;
+  }
+  .top{
+    display: flex;
+    gap: 20px;
+    font-size: 1.3rem;
+    margin-left: 20px;
+  }
+  nav{
+    display:inline-block;
+    border: 5px darkcyan dotted;
+    margin-left: 50px;
+    padding: 8px;
+  }
+  .pic{
+    height: 230px;
+    width: 159px;
+  }
+   
